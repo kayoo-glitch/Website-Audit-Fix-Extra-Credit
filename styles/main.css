@@ -7,13 +7,7 @@ image-flex {
 img {
     width: 100%;
 }
-/* LIGHTHOUSE FIX: increased text contrast */
-@media only screen and (min-device-width : 768px) and (max-device-width : 900x) {
-        
-}
-@media only screen and (min-device-width : 1200px) {
-
-}
+/* LIGHTHOUSE FIX: remove "@media only screen" that is blank inside */
 nav {
     display: flex;
     list-style: row;
