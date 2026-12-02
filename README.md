@@ -1,4 +1,5 @@
-If you scored 90 or higher: List and explain 3 passed audits.
+If you scored 90 or higher:
+
 *Buttons have an accessible name.
 This lets user know that the link that they press is a button & they see the name that describe it
 
@@ -8,7 +9,9 @@ The picture will show a text that explain what it includes, if the picture does 
 *Links have a discernible name.
 The link has a descriptive name that tells where it will lead the user to
 
+
 If you scored below 90: 
+
 *Reduce unused CSS.
 Remove unnecessary CSS code
 
